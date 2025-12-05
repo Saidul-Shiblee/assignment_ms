@@ -1,5 +1,5 @@
 /**
- * PLEASE READ THE COMPARE_ODDS_APPROACH.md FILE TO KNOW MORE ABOUT THE APPROACH
+ * PLEASE READ THE README.md FILE TO KNOW MORE ABOUT THE APPROACH
  * compareOdds(bookmakerDataArray)
  --------------------------------------------
  * KEY FEATURES:
