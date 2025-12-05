@@ -16,7 +16,7 @@ This repository contains three distinct modules developed as part of a technical
 
 ## 🎯 Task 2: Football Match Prediction Model
 
-**Location:** `predictions/` (Note: folder name contains typo)
+**Location:** `predictions/` 
 
 ## 🎯 Task 3: Interactive Match Timeline
 
